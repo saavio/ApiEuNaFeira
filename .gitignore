@@ -1,0 +1,5 @@
+# Ambiente Docker (nível raiz)
+/.env
+
+# O projeto Laravel fica versionado em src/.
+# vendor/, node_modules/, .env, etc. são ignorados pelo src/.gitignore próprio.
